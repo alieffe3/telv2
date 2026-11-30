@@ -1,26 +1,54 @@
+hysteria2://2394e300-ebf5-11f1-b313-1b16cabe5eff@50.7.196.235:8444?sni=apkaz-2.bosx.net#Channel%20%3A%20%40proxy_kafee
+
 vless://0173d52e-8e1b-4681-831e-11529677b72f@165.231.193.54:8443?flow=xtls-rprx-vision&security=tls&sni=api-6b04608f.adhil.uk&alpn=h2&fp=firefox#%E2%9A%A107%20%7C%20%E2%9A%A1Telegram%20%3D%20t.me
 
 vless://0173d52e-8e1b-4681-831e-11529677b72f@196.198.111.179:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=api-6b04608f.adhil.uk&type=tcp#%E2%9A%A106%20%7C%20%E2%9A%A1Telegram%20%3D%20t.me%2Fex_proxies
 
-vless://08b6dd4b-08df-4aa2-9580-92a3360cf07c@188.130.208.210:443?security=reality&encryption=none&pbk=x_sc52Wgwr7bsogvKRA5hHHS5PJpdocqZNW_Up1mty8&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=edge-cz1.lovely.ceo&sid=59ab2fc39ec55bc7#canfingV2rayNG-89 Need a premium VPN config? Try @failvpn_bot
+vless://046c2964-b823-4ee7-9ea5-c191e39b822a@nl-n7.kzn-vpn.ru:1443?security=reality&encryption=none&pbk=e8xvhtKtpFZUgNru3EkCGRLNvwwXlDP5zULNnNS1QBI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=nl-n7.kzn-vpn.ru&sid=deb5b7ee438c6848#Channel%20%3A%20%40proxy_kafee%20
 
 vless://0b7f8d97-44ed-403b-a8f6-39f49a6160ed@ipfast.kingmna.com:443?security=tls&type=ws&path=%2F&host=ukoijji.global.ssl.fastly.net&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&sni=cdn.akamai.steamstatic.com&fp=chrome&encryption=none#%E2%9A%A104%20%7C%20%E2%9A%A1Telegram%20%3D%20
 
-vless://10187a9d-2e8a-462e-8867-1464f04faded@tune.okamii1.ir:2626?security=reality&encryption=mlkem768x25519plus.native.0rtt.TabHjeS601al3wfKKfJC28cJMVAkVMPGQMGAv0EDvXY&pbk=eGg_7SC2NC0GR37wg9fpuZWCrQ127c3T2RkrpuBgbwc&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=2211466c12000ee4#filembad-105 Need a premium VPN config? Try @failvpn_bot
+vless://0fc3eba4-2774-4c99-cfc7-c38b007908b0@43.174.247.53:443?path=%2F55072%2Fapi&security=tls&encryption=none&insecure=0&host=aron.irandoc.info&fp=chrome&type=ws&allowInsecure=0&sni=sni.irandoc.info#canfingV2rayNG-86 Need a premium VPN config? Try @failvpn_bot
+
+vless://1653818d-532e-46be-b825-384107fb7c3a@edge.mediacorphub.org:443?serviceName=hub.v1.ObjectService&allowInsecure=0&insecure=0&security=tls&type=grpc&fp=firefox&sni=edge.mediacorphub.org&encryption=none#canfingV2rayNG-112 Need a premium VPN config? Try @failvpn_bot
 
 vless://2144e802-a64f-4261-af53-41309fee1d99@221.133.21.135:8444?&security=tls&fp=chrome&sni=www.bing.com&type=ws&headerType=none&host=221.133.21.135&path=/tk#%E2%9A%A105%20%7C%20%E2%9A%A1Telegram%20%3D%20
 
-vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=chrome&spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#filembad-159 Need a premium VPN config? Try @failvpn_bot
+vless://24527e1f-e369-48f2-b992-678d98c8eaab@bak198.ramzshadi.ir:1010?mode=auto&path=%2F&security=reality&encryption=mlkem768x25519plus.native.0rtt.OXBjUbF7yAvHzJ46yQNyNLpKhg3p_ZQfzLbbXIQAJ1o&pbk=UKTup3JZ-Vg2J-hKvC9Oe8BQZPVzESKg6Dlh5-0DKBE&fp=chrome&type=xhttp&sni=play.google.com&sid=210cf428443b0d26#filembad-129 Need a premium VPN config? Try @failvpn_bot
 
-vless://5be9cd41-d66c-4ffa-903b-f99ac830f444@79.133.126.86:8443?encryption=mlkem768x25519plus.native.0rtt.oQa6WqSR8RotUWNUOot8qfXrWb4jjBeINuuQNafpLWQ&flow=xtls-rprx-vision&headerType=http&host=play.google.com&path=%2F&security=none&type=tcp#canfingV2rayNG-199 Need a premium VPN config? Try @failvpn_bot
+vless://24527e1f-e369-48f2-b992-678d98c8eaab@sw198.ramzshadi.ir:6033?encryption=mlkem768x25519plus.native.0rtt.5jOPjLQYdu0-JR8pLtCz7Stf3DxFRriQj0HUm6GZiXA&security=reality&type=xhttp&headerType=none&path=%2F&mode=auto&sni=play.google.com&fp=chrome&pbk=oshvHv34klo_Tt7CPOCKucjlS4T4ADM9zIC0Xug4G0U&sid=39973b22ad96640f#filembad-121 Need a premium VPN config? Try @failvpn_bot
 
-vless://6d5ce38c-7cb1-46a0-9e31-24a52a9f333b@game.celvixo.ir:2087?path=%2F&security=none&encryption=none&host=cp.xelzano.ir&type=ws#filembad-232 Need a premium VPN config? Try @failvpn_bot
+vless://411ea31f-a1ba-4a70-9cfc-c59b00a6932d@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#Channel%20%3A%20%40proxy_kafee%20
 
-vless://7e544a9d-7667-413b-bbb0-b3bb1aac6d77@104.16.72.41:443?path=%2Frsedgws&security=tls&encryption=none&insecure=0&host=shegeftihaaa.net&type=ws&allowInsecure=0&sni=shegeftihaaa.net#canfingV2rayNG-244 Need a premium VPN config? Try @failvpn_bot
+vless://4201786b-d99b-4147-a5f0-20d47acddb81@4935e4t.de25.h1clayd.click:443?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw&security=reality&sid=6976d670818644cc&sni=4935e4t.de25.h1clayd.click&type=tcp&fp=qq#filembad-158 Need a premium VPN config? Try @failvpn_bot
+
+vless://460bb99e-5c26-4fce-a86a-d904d965b391@cafe-code.zelmiko.ir:56066?encryption=mlkem768x25519plus.native.0rtt.QqINAHsy4TALEd8eYzSpnZNF0W8o5IA0C4kEO3sWySc&security=tls&sni=login.zanjanphone.ir&fp=chrome&type=tcp&headerType=none#Channel%20%3A%20%40proxy_kafee
+
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#filembad-177 Need a premium VPN config? Try @failvpn_bot
+
+vless://50414e45-4c5f-5a45-5553-716219117c09@104.19.229.143:443?path=%2Fstream%2FPANEL_ZEUS%2F716219117c09&security=tls&encryption=none&insecure=0&host=knzvpeeoun4s.foribop.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=knzvpeeoun4s.foribop.workers.dev#Channel%20%3A%20%40proxy_kafee%20
+
+vless://6d5ce38c-7cb1-46a0-9e31-24a52a9f333b@game.celvixo.ir:2087?path=%2F&security=none&encryption=none&host=cp.xelzano.ir&type=ws#filembad-231 Need a premium VPN config? Try @failvpn_bot
+
+vless://6e7074b7-1af9-441d-9e01-2364e3eb8460@193.202.113.122:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=170.0.0.192.in-addr.arpa&fp=firefox&pbk=65d6SIYIqiX-SN4vx_BnNiQJ8Lnr0HAgUKoT7WgWRgI&sid=ee169e93d3c277a1&spx=%2Fv%2F7zpmbwgqop3kg&type=tcp&headerType=none&host=%2F%3FTelegram---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP#Channel%20%3A%20%40proxy_kafee
+
+vless://73e08fcb-a0c7-45d0-b55d-f78c903c64a6@dl2.gooniforoshi.fun:443?path=%2Fdownload.php&security=tls&encryption=none&insecure=0&host=dl2.gooniforoshi.fun&type=ws&allowInsecure=0&sni=dl2.gooniforoshi.fun#canfingV2rayNG-236 Need a premium VPN config? Try @failvpn_bot
+
+vless://91c1a221-05b2-4dd5-b5ab-d9793f8a7a6b@87.58.203.4:8443?security=reality&encryption=none&pbk=FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=nl8.zelviroi.org&sid=7da3ba09a037e956#Channel%20%3A%20%40proxy_kafee%20
+
+vless://9a671182-63d4-40b0-a203-2cac6f7f0ccf@199.232.20.113:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&encryption=none&insecure=0&host=Winrara-accxh-python3.global.ssl.fastly.net&fp=safari&type=xhttp&allowInsecure=0&sni=community.fastly.steamstatic.com#canfingV2rayNG-292 Need a premium VPN config? Try @failvpn_bot
 
 vless://9afdc92d-4e88-4787-8d75-c95f7685d294@free-server.techsonic.dev:443?allowInsecure=1&encryption=none&fp=chrome&security=tls&sni=aka.ms&type=tcp#%F0%9F%87%B3%F0%9F%87%B103%20%7C%20%E2%9A%A1Telegram%20%3D%20t.me
 
-vless://d342d11e-d224-4463-b982-532309285094@88.216.69.253:443?path=/fp&security=tls&encryption=none&insecure=0&host=ccc.010304.xyz&type=ws&allowInsecure=0&sni=ccc.010304.xyz#canfingV2rayNG-366 Need a premium VPN config? Try @failvpn_bot
+vless://afe143cb-76e2-4202-995d-da09f07b0cd9@www.speedtest.net:443?path=%2FeyJqdW5rIjoiN2pxZ1lxeHQyZ1dudjloIiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcm94eWlwIiwicGFuZWxJUHMiOltdfQ%3D%3D%3Fed%3D2560&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=ez-72da5d.ezaccess1ebe0e6.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=ez-72Da5d.eZAccEsS1eBE0E6.wOrkers.DeV#canfingV2rayNG-326 Need a premium VPN config? Try @failvpn_bot
+
+vless://b8bc7065-dc18-4a1a-a376-e7385012cce9@2.26.89.19:443?security=reality&encryption=none&pbk=nW0lYcH6WQFuN_CAOP4LKdZvIdxbuPWMLKxq-18KQBA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=assets-ms-38.ecom-ai-solutions.com&sid=7ad73ab960ab7556#filembad-319 Need a premium VPN config? Try @failvpn_bot
+
+vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=durov.sky-vault.top&fp=firefox&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af&type=tcp&headerType=none#Channel%20%3A%20%40proxy_kafee
+
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@f0d7aft.nl17.h1clayd.click:443?encryption=none&security=reality&type=tcp&sni=f0d7aft.nl17.h1clayd.click&fp=chrome&pbk=kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI&sid=8956c57cb4c4f8d2#canfingV2rayNG-353 Need a premium VPN config? Try @failvpn_bot
+
+vless://cdb7fa1d-6e7a-467c-da9c-da363c7bf779@panel.apexkey.store:2053?encryption=none&security=reality&type=tcp&sni=www.cloudflare.com&fp=chrome&pbk=DEFJSLdILrvauMpwtpvFZddadpt3rNtv03Dui2EkmRk&sid=68#canfingV2rayNG-354 Need a premium VPN config? Try @failvpn_bot
 
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@48.102.207.167:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=www.google.com&pbk=MZEux6K9MlKwN9dto2Mj2gGS6IJSEs229nFPh5aYwSQ&sid=32e95dff907cc876&fp=firefox#%F0%9F%87%B5%F0%9F%87%B109%20%7C%20%E2%9A%A1Telegram%20%3D%20t.me%2Fex_proxies
 
